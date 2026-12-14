@@ -5274,24 +5274,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@strapi/admin@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/admin@npm:5.64.0"
+"@strapi/admin@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/admin@npm:5.66.0"
   dependencies:
     "@casl/ability": "npm:6.7.5"
     "@internationalized/date": "npm:3.12.1"
     "@radix-ui/react-context": "npm:1.0.1"
     "@radix-ui/react-toolbar": "npm:1.1.19"
     "@reduxjs/toolkit": "npm:1.9.7"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/permissions": "npm:5.64.0"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/typescript-utils": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
-    "@testing-library/dom": "npm:10.4.1"
-    "@testing-library/react": "npm:16.3.2"
-    "@testing-library/user-event": "npm:14.6.1"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/permissions": "npm:5.66.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/typescript-utils": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
+    "@testing-library/dom": "npm:10.4.2"
+    "@testing-library/react": "npm:16.3.3"
+    "@testing-library/user-event": "npm:14.6.8"
     axios: "npm:1.20.0"
     bcryptjs: "npm:2.4.3"
     boxen: "npm:5.1.2"
@@ -5344,15 +5344,15 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/0fad03de86c9815a19b541fa67ab8214feb1dca840a801c8566dcb0b0f9e68fa096a28dade863c4875d1ea1fe60a736b4afbffd311c7d7f2450b595ae708e167
+  checksum: 10c0/2e35c4a8d0a77b3d9a19eee9b57193e29e074aafd2f1b7947b97b6cc9df84525a923f387e0081ad105ad4029e256239a947db6f0f12ef2f3e9a5f9ffb2065aaf
   languageName: node
   linkType: hard
 
-"@strapi/cloud-cli@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/cloud-cli@npm:5.64.0"
+"@strapi/cloud-cli@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/cloud-cli@npm:5.66.0"
   dependencies:
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/utils": "npm:5.66.0"
     axios: "npm:1.20.0"
     boxen: "npm:5.1.2"
     chalk: "npm:4.1.2"
@@ -5365,7 +5365,7 @@ __metadata:
     jsonwebtoken: "npm:9.0.3"
     jwks-rsa: "npm:3.1.0"
     lodash: "npm:4.18.1"
-    minimatch: "npm:11.0.1"
+    minimatch: "npm:11.0.8"
     open: "npm:11.0.4"
     ora: "npm:5.4.1"
     pkg-up: "npm:3.1.0"
@@ -5374,13 +5374,13 @@ __metadata:
     yup: "npm:0.32.9"
   bin:
     cloud-cli: bin/index.js
-  checksum: 10c0/e1f550c2db42eda1417afc1c46215a39dc33f981b46ad8025b2afe34fa5c116a32014ddc58c09d1757cccbf6f8420316e96f3667110b97626de1e3021ea8bc12
+  checksum: 10c0/4f0801af2ad162e2052da9597c8b854268b77f623cccafb3075be31deae1bbd9e64f34a2c52cb3429a6744e5d8d8f561193256c13071fbd5509582aa35f3cc68
   languageName: node
   linkType: hard
 
-"@strapi/content-manager@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/content-manager@npm:5.64.0"
+"@strapi/content-manager@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/content-manager@npm:5.66.0"
   dependencies:
     "@casl/ability": "npm:6.7.5"
     "@dnd-kit/core": "npm:6.3.1"
@@ -5389,13 +5389,13 @@ __metadata:
     "@radix-ui/react-toolbar": "npm:1.1.19"
     "@reduxjs/toolkit": "npm:1.9.7"
     "@sindresorhus/slugify": "npm:1.1.0"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     codemirror5: "npm:codemirror@^5.65.11"
     date-fns: "npm:2.30.0"
-    dompurify: "npm:3.4.17"
+    dompurify: "npm:3.5.0"
     fractional-indexing: "npm:3.2.0"
     highlight.js: "npm:^10.4.1"
     immer: "npm:9.0.21"
@@ -5431,20 +5431,20 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/2856b1656ade158d4e97b30a5cca932df049e9029e146ec5d662b2c6c89d6d1fc43e2f2cc212fb7faba7c35f08650ba7a50c3c233cc846189deb001b4adac6b6
+  checksum: 10c0/03865f0a2414c8e2d9c95c89c325819cca5bc774b25828c1362bfdb82a9e5245a64435de40236abf1c2f9c46610128f062917b2be311f2ed065ccb58d454926b
   languageName: node
   linkType: hard
 
-"@strapi/content-releases@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/content-releases@npm:5.64.0"
+"@strapi/content-releases@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/content-releases@npm:5.66.0"
   dependencies:
     "@reduxjs/toolkit": "npm:1.9.7"
-    "@strapi/database": "npm:5.64.0"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/database": "npm:5.66.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     date-fns: "npm:2.30.0"
     date-fns-tz: "npm:2.0.1"
     formik: "npm:2.4.9"
@@ -5460,13 +5460,13 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/e8c5dbf9a05d1127ba7bdebcf6968ef0a1f834bf5d29a97ba02a9c1ddd8c529b1864bfbc51ffba9d265d98a907c0c67d11d77af3f56940839abc40613c0cead3
+  checksum: 10c0/17b9f1c9370a6da034d18ff10c15d5c67ff3f780bf03b51e01afb82cf9c1a2753aef2ffdbc5414ad17db2b5af0ee6e39ca1724e2c0ae3da4a3e5d219058c1d44
   languageName: node
   linkType: hard
 
-"@strapi/content-type-builder@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/content-type-builder@npm:5.64.0"
+"@strapi/content-type-builder@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/content-type-builder@npm:5.66.0"
   dependencies:
     "@ai-sdk/react": "npm:3.0.280"
     "@dnd-kit/core": "npm:6.3.1"
@@ -5475,10 +5475,10 @@ __metadata:
     "@dnd-kit/utilities": "npm:3.2.2"
     "@reduxjs/toolkit": "npm:1.9.7"
     "@sindresorhus/slugify": "npm:1.1.0"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/generators": "npm:5.64.0"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/generators": "npm:5.66.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/utils": "npm:5.66.0"
     ai: "npm:6.0.277"
     date-fns: "npm:2.30.0"
     fs-extra: "npm:11.3.4"
@@ -5500,13 +5500,13 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/cee49b78973f8cc74daeda4a23a7ae35ec6a1007b6897e414fa8cbbb801bae47148d39723d4c2a8d754c06633aa2e311be25e6fb81a4ff7a636c24dd828e9fe6
+  checksum: 10c0/a657b32032285481301078c077c0853c8cfddb57fe1bf744baf4cc3442ba88f164012361698f833450ed68b707eacfe9ea9d7e63fe2e5c42ee6ee324d2028366
   languageName: node
   linkType: hard
 
-"@strapi/core@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/core@npm:5.64.0"
+"@strapi/core@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/core@npm:5.66.0"
   dependencies:
     "@casl/ability": "npm:6.7.5"
     "@koa/cors": "npm:5.0.0"
@@ -5514,15 +5514,15 @@ __metadata:
     "@modelcontextprotocol/node": "npm:2.1.1"
     "@modelcontextprotocol/server": "npm:2.3.1"
     "@paralleldrive/cuid2": "npm:2.2.2"
-    "@strapi/admin": "npm:5.64.0"
-    "@strapi/database": "npm:5.64.0"
-    "@strapi/generators": "npm:5.64.0"
-    "@strapi/logger": "npm:5.64.0"
-    "@strapi/openapi": "npm:5.64.0"
-    "@strapi/permissions": "npm:5.64.0"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/typescript-utils": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/admin": "npm:5.66.0"
+    "@strapi/database": "npm:5.66.0"
+    "@strapi/generators": "npm:5.66.0"
+    "@strapi/logger": "npm:5.66.0"
+    "@strapi/openapi": "npm:5.66.0"
+    "@strapi/permissions": "npm:5.66.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/typescript-utils": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     "@vercel/stega": "npm:0.1.2"
     bcryptjs: "npm:2.4.3"
     boxen: "npm:5.1.2"
@@ -5564,20 +5564,20 @@ __metadata:
     resolve.exports: "npm:2.0.2"
     semver: "npm:7.7.4"
     typescript: "npm:5.9.3"
-    undici: "npm:8.12.4"
+    undici: "npm:8.13.0"
     yup: "npm:0.32.9"
     zod: "npm:4.6.7"
-  checksum: 10c0/ab4d240699045a746545a4d8d8feab37bdeee7a862433c7507535d9fd7f41bdea690f2c098dffd89a85dd4a0aa7d2efe2e05f82022d0e0f886779d90d2be9a1b
+  checksum: 10c0/c1c649437135dab13ebd04b71b5c85d0dfbe43645e51d5fbe36924b08175bf2b7096a5bf2df3c31beb5fc0741243b2b278a9512f3d3e468349979ffd51c77da1
   languageName: node
   linkType: hard
 
-"@strapi/data-transfer@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/data-transfer@npm:5.64.0"
+"@strapi/data-transfer@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/data-transfer@npm:5.66.0"
   dependencies:
-    "@strapi/logger": "npm:5.64.0"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/logger": "npm:5.66.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     chalk: "npm:4.1.2"
     cli-table3: "npm:0.6.5"
     commander: "npm:8.3.0"
@@ -5591,17 +5591,17 @@ __metadata:
     stream-chain: "npm:4.2.6"
     tar: "npm:7.5.22"
     tar-stream: "npm:2.2.0"
-    ws: "npm:8.21.2"
-  checksum: 10c0/174c866313f575b76fb1e0cc9c95ad80f3b5040133d75d29fbde64c5d2d148494b33cf61887ed0770d6ea17ef69ec5e73bdf117264972bcb3d78cc9070a3590a
+    ws: "npm:8.23.0"
+  checksum: 10c0/4b2cd2b031ba0041d0d91e86a819db0719a3507ce1742a0e4ddc4a9b44c75abeeeb33ed5d0fc0b6a61a64e292adf893619323ca0404088c20c28ef3ce391445e
   languageName: node
   linkType: hard
 
-"@strapi/database@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/database@npm:5.64.0"
+"@strapi/database@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/database@npm:5.66.0"
   dependencies:
     "@paralleldrive/cuid2": "npm:2.2.2"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/utils": "npm:5.66.0"
     ajv: "npm:8.20.0"
     date-fns: "npm:2.30.0"
     debug: "npm:4.3.4"
@@ -5609,13 +5609,13 @@ __metadata:
     knex: "npm:3.3.0"
     lodash: "npm:4.18.1"
     semver: "npm:7.7.4"
-  checksum: 10c0/3fc1a7fec490becb1506a70cd9c3a534f6f992e289242dbc28733ae06b7e53545086d32624eb956c6de8cbd910eedc8a95f9f79c46be7813a35d26a8a3629fd9
+  checksum: 10c0/4d9603381fab915d6a954a47c835411213421691aa5155548bee724c5e42db10c6e9405c963d2f3ba1d77773400884a3d7b1ed43e1eeea57e70304e976095e09
   languageName: node
   linkType: hard
 
-"@strapi/design-system@npm:2.3.1":
-  version: 2.3.1
-  resolution: "@strapi/design-system@npm:2.3.1"
+"@strapi/design-system@npm:2.5.0":
+  version: 2.5.0
+  resolution: "@strapi/design-system@npm:2.5.0"
   dependencies:
     "@base-ui/react": "npm:1.7.0"
     "@codemirror/lang-json": "npm:6.0.1"
@@ -5642,7 +5642,7 @@ __metadata:
     "@radix-ui/react-tabs": "npm:1.1.2"
     "@radix-ui/react-tooltip": "npm:1.1.7"
     "@radix-ui/react-use-callback-ref": "npm:1.1.0"
-    "@strapi/ui-primitives": "npm:2.3.1"
+    "@strapi/ui-primitives": "npm:2.5.0"
     "@tanstack/react-virtual": "npm:^3.10.8"
     "@uiw/react-codemirror": "npm:4.22.2"
     class-variance-authority: "npm:0.7.1"
@@ -5652,15 +5652,18 @@ __metadata:
     tailwind-merge: "npm:3.6.0"
     tailwindcss: "npm:4.3.3"
   peerDependencies:
+    "@shadcn/lint": ^0.2.3
     "@strapi/icons": ^2.0.0 || ^2.0.0-beta || ^2.0.0-alpha || ^2.3.0-alpha
     "@types/react": ^18.0.0
     react: ^18.0.0
     react-dom: ^18.0.0
     styled-components: ^6.0.0
   peerDependenciesMeta:
+    "@shadcn/lint":
+      optional: true
     "@types/react":
       optional: true
-  checksum: 10c0/1536474d8af2b413f94802f3da084281c38947629bbf3bfb6098acecd7d60cef4b37cfe16972b8d5dfc78cfcfb4c1398243846012db0b4f0ab7656deedb72085
+  checksum: 10c0/6a7d7ec5cb42f60d8690d063c4b3f38df8b8ab6520044ddb8561cbbc80588236a410d7045ca988674cbf96623f3d487f401960dbddd521ad9c435728d7e0158b
   languageName: node
   linkType: hard
 
@@ -5705,15 +5708,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@strapi/email@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/email@npm:5.64.0"
+"@strapi/email@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/email@npm:5.66.0"
   dependencies:
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/provider-email-sendmail": "npm:5.64.0"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/provider-email-sendmail": "npm:5.66.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     koa2-ratelimit: "npm:^1.1.3"
     lodash: "npm:4.18.1"
     react-intl: "npm:6.6.2"
@@ -5731,17 +5734,17 @@ __metadata:
   peerDependenciesMeta:
     "@types/koa":
       optional: true
-  checksum: 10c0/d95b3dcb89b177747d4e7b355de32ccbcd167430170f93d4e875a1e43e7b9ecb997f11de0f9b2d78ef6d452a5528b34284ac39ac47604c6c3d6ad43fd2f8dfbb
+  checksum: 10c0/125a6817a92069fc72502fafe61f624418322ae0a4fcbc204ba89d375fce46efa27c9a2fa7f3f99527d5a462e0ae524d42fa60ad066a156178c7372dcb58a5ef
   languageName: node
   linkType: hard
 
-"@strapi/generators@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/generators@npm:5.64.0"
+"@strapi/generators@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/generators@npm:5.66.0"
   dependencies:
     "@sindresorhus/slugify": "npm:1.1.0"
-    "@strapi/typescript-utils": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/typescript-utils": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     chalk: "npm:4.1.2"
     fs-extra: "npm:11.3.4"
     handlebars: "npm:4.7.10"
@@ -5749,18 +5752,18 @@ __metadata:
     lodash: "npm:4.18.1"
     plop: "npm:4.0.5"
     pluralize: "npm:8.0.0"
-  checksum: 10c0/1a55f22855b7bd828e29366a8a9458e42be39febbf476778d0a9cd12b3b0c0cfdeda7842df731e8a4854f845237cd134ec23c1a788a82f0806486f563a618761
+  checksum: 10c0/8fe2a2925409d50baa524c3cb51e4c3e6f2359fef14f83a1718414420ab471fd121b505a28ca50b9561b2313712ae22daa55cc76f4dbe1cf2f2db2da0e978633
   languageName: node
   linkType: hard
 
-"@strapi/i18n@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/i18n@npm:5.64.0"
+"@strapi/i18n@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/i18n@npm:5.66.0"
   dependencies:
     "@reduxjs/toolkit": "npm:1.9.7"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/utils": "npm:5.66.0"
     lodash: "npm:4.18.1"
     qs: "npm:6.17.0"
     react-intl: "npm:6.6.2"
@@ -5774,13 +5777,13 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/9a591c84e09f28715ec956bb96bbc26045b46a440d96b0f6fff03ff54689f897c230fc7ba81465af61b00655e57331bc577552a795cc178bf3de8a2c0276fd8a
+  checksum: 10c0/968f57a9f10fd79654eec0b1ebefbd1104459c0420d76ba6977da950ea777d7588654f02b5489a24815d53782c9b4c2668bba7efaf290748568293d0e81443ca
   languageName: node
   linkType: hard
 
-"@strapi/icons@npm:2.3.1":
-  version: 2.3.1
-  resolution: "@strapi/icons@npm:2.3.1"
+"@strapi/icons@npm:2.5.0":
+  version: 2.5.0
+  resolution: "@strapi/icons@npm:2.5.0"
   peerDependencies:
     "@types/react": ^18.0.0
     react: ^18.0.0
@@ -5789,7 +5792,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/f686cb1d12fd42575e2a34a2b85d2937ef5af71141bb1d03212231cca11e67e414af060e3e11af829652328ae9ed816046f45a16ce60b5d202573c4b3451fefe
+  checksum: 10c0/f09d0ebc3f41854775f4f5762f5fd2af2025629aa865be483b374b73c57831b3f20826af500adb415c758bcef2db8b67e6c6030b8a221167c4734d1890cb2e19
   languageName: node
   linkType: hard
 
@@ -5804,46 +5807,47 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@strapi/logger@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/logger@npm:5.64.0"
+"@strapi/logger@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/logger@npm:5.66.0"
   dependencies:
     lodash: "npm:4.18.1"
     winston: "npm:3.10.0"
-  checksum: 10c0/144f60cf631cc4ff659b75aa30201dc5a450f69dcccaa3d12017d50d146fad5cdd62a5268b17ac0f0afdc74e9b2570baf665726bdf2fc7923dffc0279f640f19
+  checksum: 10c0/c08aa52d8f7599aa25b3de9a942a43a5ddd05a9325f15a9eea2b9dae338bd538d3b562bcc8918462c0c14841486aae36a7d7b89f7e98aae6e8d901882a444db1
   languageName: node
   linkType: hard
 
-"@strapi/openapi@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/openapi@npm:5.64.0"
+"@strapi/openapi@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/openapi@npm:5.66.0"
   dependencies:
+    "@strapi/utils": "npm:5.66.0"
     debug: "npm:4.3.4"
     openapi-types: "npm:12.1.3"
     zod: "npm:4.6.7"
-  checksum: 10c0/f2206f95badeb9176e8ff03105bb0331e37979193f55d7c8f59a3e2fe25638c578ef4aadcdf0fcd6134df4f27f4f00eedcde459617f5eb8f00c111bb74af9a11
+  checksum: 10c0/043ebfb2464c11806aedfa2bcde93f52b71dce8e09fedc036927ae1a5e1c070c7c809fc5e12b5d748c09c983b711cf9242460ef3ccd3c58b411705fc0acb892d
   languageName: node
   linkType: hard
 
-"@strapi/permissions@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/permissions@npm:5.64.0"
+"@strapi/permissions@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/permissions@npm:5.66.0"
   dependencies:
     "@casl/ability": "npm:6.7.5"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/utils": "npm:5.66.0"
     lodash: "npm:4.18.1"
     qs: "npm:6.17.0"
     sift: "npm:16.0.1"
-  checksum: 10c0/f2914027035b44c4ad8f09867307fa19d3b6a7b8009fa30588fe13f5c55fab5a06a36c4fa3e77bac476c8597441c4465011b9bb04799f48899273692309bb46f
+  checksum: 10c0/5a5142f6dd9ae54827dae78a2a0a738ece01361f209642bc5516bed6e7028bec37f56d646c4e079b83c5f77b81b93273ec3098469be7f5fa46c9393be2c2ad7d
   languageName: node
   linkType: hard
 
-"@strapi/plugin-color-picker@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/plugin-color-picker@npm:5.64.0"
+"@strapi/plugin-color-picker@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/plugin-color-picker@npm:5.66.0"
   dependencies:
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
     react-colorful: "npm:5.6.1"
     react-intl: "npm:6.6.2"
   peerDependencies:
@@ -5852,17 +5856,17 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/ea15fd19bba8128ab4d72f1d65c60470c3e1e3a6c593c02c2cc06251777cf27dc03f346a38c4e6979cd267172de766698aa29ef30bc943c3979ef6d6ceae7400
+  checksum: 10c0/fc2f79ccaf90c988c077c9c14e7be22b914f41ebc7f9d784a23be951b3ba1dd59f0ebd6a8032e024f63388af67d0bc80f414bee488d12462d6c714e2c96303c8
   languageName: node
   linkType: hard
 
-"@strapi/plugin-users-permissions@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/plugin-users-permissions@npm:5.64.0"
+"@strapi/plugin-users-permissions@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/plugin-users-permissions@npm:5.66.0"
   dependencies:
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/utils": "npm:5.66.0"
     bcryptjs: "npm:2.4.3"
     formik: "npm:2.4.9"
     immer: "npm:9.0.21"
@@ -5884,46 +5888,46 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/9caa9d785ba89c5f74bcf70bde695968fcb9fbc484c6e1884f9a8dce15c74326b1f6ebb4fb781b36674ca5ac889b1b1c7a89aab6884644cb94421c2a7666639f
+  checksum: 10c0/0fb5803e250f1d0e389ccf7c1348d6696c146c635a2fe8148e885e89b8adcc5bc98c818c904f60bca76bfb81f13e711c9151bab4d151fa8483e0151c6930c993
   languageName: node
   linkType: hard
 
-"@strapi/provider-email-nodemailer@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/provider-email-nodemailer@npm:5.64.0"
+"@strapi/provider-email-nodemailer@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/provider-email-nodemailer@npm:5.66.0"
   dependencies:
     nodemailer: "npm:10.1.4"
-  checksum: 10c0/c15da18db9d88e3c422f37e307b00801b9070c8619939fd7e0dfe10cc4ac189b3f918e46635ee95fb55f0f03a7f07dba7b15db0816b960f7afa3d74fb9d4b31a
+  checksum: 10c0/ca212cf73e5a41fc9c8293d9558bd442cd42d6b0f7a4b517d67434b6b6541e643a581c1af2b10a8e125b38d7e972c1e54e5354e8f3f2530a08f6865407a14ae7
   languageName: node
   linkType: hard
 
-"@strapi/provider-email-sendmail@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/provider-email-sendmail@npm:5.64.0"
+"@strapi/provider-email-sendmail@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/provider-email-sendmail@npm:5.66.0"
   dependencies:
     nodemailer: "npm:10.1.4"
-  checksum: 10c0/46373211e0831bc86cfd9a4797f7d62d7b4a856d0364899c195b863e06dca9510cebbe614ec6f5e7429b874e0c8312f893fb20e6331f009f2e88356e858e82c4
+  checksum: 10c0/01a8dd9dfa42a3bba955bb698eaa1c2a9a6e34c1d4873fad424e9875e33cea2452480a99986179e056e1a2a6388f3f7a9b433a084e74ca039128278256d10682
   languageName: node
   linkType: hard
 
-"@strapi/provider-upload-local@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/provider-upload-local@npm:5.64.0"
+"@strapi/provider-upload-local@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/provider-upload-local@npm:5.66.0"
   dependencies:
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/utils": "npm:5.66.0"
     fs-extra: "npm:11.3.4"
-  checksum: 10c0/eeb0e363f505efc72aeb23fbc9f7dde4c9fa9d9ee34df9a2ba5a254aedca8b36b31f9f93acaaab00842f4f6a2651e52d3ab682884fc3af7e589322c977891499
+  checksum: 10c0/91940c2c29adefd904a97f04a6ab59faed819a5a68b8b7ecbce117bc74e90978afa8d99fa54696e790f0bbc2ade30527da9d28998b19c822e861b30aabc99414
   languageName: node
   linkType: hard
 
-"@strapi/review-workflows@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/review-workflows@npm:5.64.0"
+"@strapi/review-workflows@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/review-workflows@npm:5.66.0"
   dependencies:
     "@reduxjs/toolkit": "npm:1.9.7"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/utils": "npm:5.66.0"
     date-fns: "npm:2.30.0"
     fractional-indexing: "npm:3.2.0"
     koa: "npm:2.16.4"
@@ -5943,34 +5947,34 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/c855e547ea1a510f1b3637c8361d665f3ae5f2e02aa1371c62767aa5b363f9cd7159345acfa43ec3473e7050384aab50eb1b848b347103a7195c164e92ec1872
+  checksum: 10c0/201aa6152c86b022a4f222eb359aefcbb46be8bbdcb77035dda91d617790c26e122f9819d84d1bf3db2d0c422e5d387498d3c5bc14ce6355adecfd06b5fbe856
   languageName: node
   linkType: hard
 
-"@strapi/strapi@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/strapi@npm:5.64.0"
+"@strapi/strapi@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/strapi@npm:5.66.0"
   dependencies:
     "@pmmmwh/react-refresh-webpack-plugin": "npm:0.5.17"
-    "@strapi/admin": "npm:5.64.0"
-    "@strapi/cloud-cli": "npm:5.64.0"
-    "@strapi/content-manager": "npm:5.64.0"
-    "@strapi/content-releases": "npm:5.64.0"
-    "@strapi/content-type-builder": "npm:5.64.0"
-    "@strapi/core": "npm:5.64.0"
-    "@strapi/data-transfer": "npm:5.64.0"
-    "@strapi/database": "npm:5.64.0"
-    "@strapi/email": "npm:5.64.0"
-    "@strapi/generators": "npm:5.64.0"
-    "@strapi/i18n": "npm:5.64.0"
-    "@strapi/logger": "npm:5.64.0"
-    "@strapi/openapi": "npm:5.64.0"
-    "@strapi/permissions": "npm:5.64.0"
-    "@strapi/review-workflows": "npm:5.64.0"
-    "@strapi/types": "npm:5.64.0"
-    "@strapi/typescript-utils": "npm:5.64.0"
-    "@strapi/upload": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/admin": "npm:5.66.0"
+    "@strapi/cloud-cli": "npm:5.66.0"
+    "@strapi/content-manager": "npm:5.66.0"
+    "@strapi/content-releases": "npm:5.66.0"
+    "@strapi/content-type-builder": "npm:5.66.0"
+    "@strapi/core": "npm:5.66.0"
+    "@strapi/data-transfer": "npm:5.66.0"
+    "@strapi/database": "npm:5.66.0"
+    "@strapi/email": "npm:5.66.0"
+    "@strapi/generators": "npm:5.66.0"
+    "@strapi/i18n": "npm:5.66.0"
+    "@strapi/logger": "npm:5.66.0"
+    "@strapi/openapi": "npm:5.66.0"
+    "@strapi/permissions": "npm:5.66.0"
+    "@strapi/review-workflows": "npm:5.66.0"
+    "@strapi/types": "npm:5.66.0"
+    "@strapi/typescript-utils": "npm:5.66.0"
+    "@strapi/upload": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     "@tailwindcss/postcss": "npm:4.3.3"
     "@tailwindcss/vite": "npm:4.3.3"
     "@vitejs/plugin-react-swc": "npm:3.11.0"
@@ -6000,7 +6004,7 @@ __metadata:
     pkg-up: "npm:3.1.0"
     postcss: "npm:8.5.32"
     postcss-loader: "npm:8.2.1"
-    prettier: "npm:3.9.9"
+    prettier: "npm:3.9.10"
     react-refresh: "npm:0.14.0"
     read-pkg-up: "npm:7.0.1"
     resolve-from: "npm:5.0.0"
@@ -6010,7 +6014,7 @@ __metadata:
     tailwindcss: "npm:4.3.3"
     typescript: "npm:5.9.3"
     util: "npm:0.12.5"
-    vite: "npm:6.4.5"
+    vite: "npm:6.4.6"
     webpack: "npm:5.109.2"
     webpack-bundle-analyzer: "npm:5.3.0"
     webpack-dev-middleware: "npm:7.4.6"
@@ -6023,21 +6027,21 @@ __metadata:
     styled-components: ^6.0.0
   bin:
     strapi: bin/strapi.js
-  checksum: 10c0/1231e2a70223fd1668efbf6884ea30f4b5d34d1a11fdf55d2428f009d4e78dd1c02627db631bd6a31a7e8122e60b4c24bfd44b775a486024b0c6dfe730e95d45
+  checksum: 10c0/d151484fd9c032cf6639b793a4c1d72b65e745977b9c0b263511ef6ae9f0453d6f3e3c2916518764bbe6fff2bbb1b58195bdf197116bc37b66e7306ede4f7a32
   languageName: node
   linkType: hard
 
-"@strapi/types@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/types@npm:5.64.0"
+"@strapi/types@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/types@npm:5.66.0"
   dependencies:
     "@casl/ability": "npm:6.7.5"
     "@koa/cors": "npm:5.0.0"
     "@koa/router": "npm:12.0.2"
-    "@strapi/database": "npm:5.64.0"
-    "@strapi/logger": "npm:5.64.0"
-    "@strapi/permissions": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/database": "npm:5.66.0"
+    "@strapi/logger": "npm:5.66.0"
+    "@strapi/permissions": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     "@types/json-logic-js": "npm:2.0.8"
     "@types/lodash": "npm:^4.14.191"
     commander: "npm:8.3.0"
@@ -6051,21 +6055,21 @@ __metadata:
   peerDependenciesMeta:
     "@types/koa":
       optional: true
-  checksum: 10c0/42d6ca0027674d3b281be221501087ef9628b273c06032e42570b8b098f34c44e1dba710ea2c85443897d1975918d37197cf0508322a68ca16904f6108d08a0f
+  checksum: 10c0/2e7cb55a3df356a3c67dfdd61bce12eee002e9af31b54f75a26851d43a913e0d44ebe4e231a353e360adb055e9ed3fde85dcf4e134691c65d0e6e43744cbfcc2
   languageName: node
   linkType: hard
 
-"@strapi/typescript-utils@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/typescript-utils@npm:5.64.0"
+"@strapi/typescript-utils@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/typescript-utils@npm:5.66.0"
   dependencies:
     chalk: "npm:4.1.2"
     cli-table3: "npm:0.6.5"
     fs-extra: "npm:11.3.4"
     lodash: "npm:4.18.1"
-    prettier: "npm:3.9.9"
+    prettier: "npm:3.9.10"
     typescript: "npm:5.9.3"
-  checksum: 10c0/ba0546e9d65657475e1bfd28b375e8fde3a162e4f57ae40fd274ba31d2b0a6550976d046afb25024c335c562362ce0542b2cba6f22d71d87a8b70aaf76765b5f
+  checksum: 10c0/669f06811607ba0bd662e2f9811b85a68c6032ae134b2f324a444753e33c75eb053b847c992ef88feb419d157d80bc3af746f56e4820ecb2c6bbb0b8dd9aafb2
   languageName: node
   linkType: hard
 
@@ -6100,9 +6104,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@strapi/ui-primitives@npm:2.3.1":
-  version: 2.3.1
-  resolution: "@strapi/ui-primitives@npm:2.3.1"
+"@strapi/ui-primitives@npm:2.5.0":
+  version: 2.5.0
+  resolution: "@strapi/ui-primitives@npm:2.5.0"
   dependencies:
     "@radix-ui/number": "npm:1.1.0"
     "@radix-ui/primitive": "npm:1.1.1"
@@ -6131,13 +6135,13 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/1ff53683d3db6d6684c3289d370b8ebe45ca278fa023997df77366d1ea8155b8bf7491292177cb56aae369664ac3e7ecab9ded6d34d8f6bb1bf75c7bdfe377ab
+  checksum: 10c0/5e0900e3714d1b7d29182f09cbb9f0a2ab24a684fa1eaa6dad67e042f9f235c8ca1ab544f99154c623bfcdccd00918640e0e8a4091087c8880cc0198433e5ae5
   languageName: node
   linkType: hard
 
-"@strapi/upload@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/upload@npm:5.64.0"
+"@strapi/upload@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/upload@npm:5.66.0"
   dependencies:
     "@dnd-kit/core": "npm:6.3.1"
     "@dnd-kit/modifiers": "npm:9.0.0"
@@ -6147,11 +6151,11 @@ __metadata:
     "@radix-ui/react-dialog": "npm:1.1.5"
     "@radix-ui/react-toggle-group": "npm:1.1.11"
     "@reduxjs/toolkit": "npm:1.9.7"
-    "@strapi/database": "npm:5.64.0"
-    "@strapi/design-system": "npm:2.3.1"
-    "@strapi/icons": "npm:2.3.1"
-    "@strapi/provider-upload-local": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/database": "npm:5.66.0"
+    "@strapi/design-system": "npm:2.5.0"
+    "@strapi/icons": "npm:2.5.0"
+    "@strapi/provider-upload-local": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     byte-size: "npm:8.1.1"
     cropperjs: "npm:1.6.2"
     date-fns: "npm:2.30.0"
@@ -6178,13 +6182,13 @@ __metadata:
     react-dom: ^18.0.0
     react-router-dom: ^6.30.3
     styled-components: ^6.0.0
-  checksum: 10c0/848ca7fc307eccee59a8fe62bb3274e74ea28ec4d5d7d48e564b80b293df14535036a0f60250b2fa309d809365657c8c6401ce21698aaf9c82461025e55b99f5
+  checksum: 10c0/dbca827e2e86ddc8e5d2ab15ae8037516bf76effb1d1c82aea77e901fcc66a73fef666d78d79e9318e0bc3f719eeb039138a43f7618714367cd2c3ff7527c633
   languageName: node
   linkType: hard
 
-"@strapi/utils@npm:5.64.0":
-  version: 5.64.0
-  resolution: "@strapi/utils@npm:5.64.0"
+"@strapi/utils@npm:5.66.0":
+  version: 5.66.0
+  resolution: "@strapi/utils@npm:5.66.0"
   dependencies:
     "@sindresorhus/slugify": "npm:1.1.0"
     date-fns: "npm:2.30.0"
@@ -6196,7 +6200,7 @@ __metadata:
     preferred-pm: "npm:5.0.0"
     yup: "npm:0.32.9"
     zod: "npm:4.6.7"
-  checksum: 10c0/0ecef2c333f6d1be3a3176cd6ea69d1127a37ba75a4b3d7cb3009f74e103505b4e3d4567eff1fc98aee7b9d776097aa40930e2b6a9f2499414fba51071c2b086
+  checksum: 10c0/8265a38c9ff40e1fb50227bde52028c7283f31ea58cc127b615cc153d39748fbd8439accb57ce108a8eb2daa4c24624336fca8f701bf12a1cd6f2432541a7e1d
   languageName: node
   linkType: hard
 
@@ -6557,9 +6561,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/dom@npm:10.4.1":
-  version: 10.4.1
-  resolution: "@testing-library/dom@npm:10.4.1"
+"@testing-library/dom@npm:10.4.2":
+  version: 10.4.2
+  resolution: "@testing-library/dom@npm:10.4.2"
   dependencies:
     "@babel/code-frame": "npm:^7.10.4"
     "@babel/runtime": "npm:^7.12.5"
@@ -6569,13 +6573,13 @@ __metadata:
     lz-string: "npm:^1.5.0"
     picocolors: "npm:1.1.1"
     pretty-format: "npm:^27.0.2"
-  checksum: 10c0/19ce048012d395ad0468b0dbcc4d0911f6f9e39464d7a8464a587b29707eed5482000dad728f5acc4ed314d2f4d54f34982999a114d2404f36d048278db815b1
+  checksum: 10c0/22c3aded3a54fc4f1a0c54aa75a881bb65e45f0128f3c5c881f9e571e593c6364c036f71b733dd0856ff2ba0debd59106e206f6764ee771dd8ed7cf82ceaa618
   languageName: node
   linkType: hard
 
-"@testing-library/react@npm:16.3.2":
-  version: 16.3.2
-  resolution: "@testing-library/react@npm:16.3.2"
+"@testing-library/react@npm:16.3.3":
+  version: 16.3.3
+  resolution: "@testing-library/react@npm:16.3.3"
   dependencies:
     "@babel/runtime": "npm:^7.12.5"
   peerDependencies:
@@ -6589,16 +6593,16 @@ __metadata:
       optional: true
     "@types/react-dom":
       optional: true
-  checksum: 10c0/f9c7f0915e1b5f7b750e6c7d8b51f091b8ae7ea99bacb761d7b8505ba25de9cfcb749a0f779f1650fb268b499dd79165dc7e1ee0b8b4cb63430d3ddc81ffe044
+  checksum: 10c0/87d65cca71a39c93fffa23746a751a7037a4b4e939ea6b234af5188e4bdec96a7568b05000db109b5b76c686899e93a329a594d7e690674e30b35594c87c9e1d
   languageName: node
   linkType: hard
 
-"@testing-library/user-event@npm:14.6.1":
-  version: 14.6.1
-  resolution: "@testing-library/user-event@npm:14.6.1"
+"@testing-library/user-event@npm:14.6.8":
+  version: 14.6.8
+  resolution: "@testing-library/user-event@npm:14.6.8"
   peerDependencies:
     "@testing-library/dom": ">=7.21.4"
-  checksum: 10c0/75fea130a52bf320d35d46ed54f3eec77e71a56911b8b69a3fe29497b0b9947b2dc80d30f04054ad4ce7f577856ae3e5397ea7dff0ef14944d3909784c7a93fe
+  checksum: 10c0/374bbf9f477fdc278f4bf56d6a27f88b1801c90cce9dffc414777dbf33fb1e421efc7341ee169cb286435bb742076a7899bb463c9927d2acca95aafaa5324820
   languageName: node
   linkType: hard
 
@@ -7773,11 +7777,11 @@ __metadata:
   resolution: "backend@workspace:."
   dependencies:
     "@retikolo/drag-drop-content-types": "npm:^2.0.0"
-    "@strapi/plugin-color-picker": "npm:5.64.0"
-    "@strapi/plugin-users-permissions": "npm:5.64.0"
-    "@strapi/provider-email-nodemailer": "npm:5.64.0"
-    "@strapi/strapi": "npm:5.64.0"
-    "@strapi/utils": "npm:5.64.0"
+    "@strapi/plugin-color-picker": "npm:5.66.0"
+    "@strapi/plugin-users-permissions": "npm:5.66.0"
+    "@strapi/provider-email-nodemailer": "npm:5.66.0"
+    "@strapi/strapi": "npm:5.66.0"
+    "@strapi/utils": "npm:5.66.0"
     better-sqlite3: "npm:^12.11.1"
     blurhash: "npm:^2.0.5"
     react: "npm:^18.3.1"
@@ -7948,15 +7952,6 @@ __metadata:
   dependencies:
     balanced-match: "npm:^4.0.2"
   checksum: 10c0/1384303638781c6a5eb3c8a7201a05e9539505792a48ec89c946b88870b7eb758c4ce26e7b5c6ae258df8b3fad5832e2ff541630931b980c3a0d9bb742962be4
-  languageName: node
-  linkType: hard
-
-"brace-expansion@npm:^5.0.8":
-  version: 5.0.12
-  resolution: "brace-expansion@npm:5.0.12"
-  dependencies:
-    balanced-match: "npm:^4.0.2"
-  checksum: 10c0/a40ac64d3bdb5bb222456514d3633c1f627f03b844f509c69e70f98b78be0ce85e21b44bbfecdd0ddd4cc0855ca4242b41ea96ddccf88c7c3c7a84405474bb3a
   languageName: node
   linkType: hard
 
@@ -8821,10 +8816,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-what@npm:^6.0.1":
-  version: 6.1.0
-  resolution: "css-what@npm:6.1.0"
-  checksum: 10c0/a09f5a6b14ba8dcf57ae9a59474722e80f20406c53a61e9aedb0eedc693b135113ffe2983f4efc4b5065ae639442e9ae88df24941ef159c218b231011d733746
+"css-what@npm:8.1.0":
+  version: 8.1.0
+  resolution: "css-what@npm:8.1.0"
+  checksum: 10c0/f80793a21b45e94df6f917b94d952d937b7a3d5ae1eabdf9d1bfaa3b0b41e3d0e4c1c2fd21e367bf96b955d5411eba6169c36cf12f63032b9b112e51f27cf20b
   languageName: node
   linkType: hard
 
@@ -9212,15 +9207,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:3.4.17":
-  version: 3.4.17
-  resolution: "dompurify@npm:3.4.17"
+"dompurify@npm:3.5.0":
+  version: 3.5.0
+  resolution: "dompurify@npm:3.5.0"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/6a12251ef5e700fc91b6d96d33e9f8b5fd590c55276f632cf42d182c5808e9f48d5bef435ab26eac235dfcc05ed8fe95e1c8308dcc502bf1050e561f14d0361a
+  checksum: 10c0/e01e1ee94c70f30da9ba923f34d07aa1e4135e57d0f6c5da5b7e0de6a5ff9bed15bb3af0996cf112786768b7e9aea3408fb5b5c776c42739ad4871c5216b8df5
   languageName: node
   linkType: hard
 
@@ -10318,25 +10313,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:13.0.7":
-  version: 13.0.7
-  resolution: "glob@npm:13.0.7"
+"glob@npm:14.0.9":
+  version: 14.0.9
+  resolution: "glob@npm:14.0.9"
   dependencies:
-    minimatch: "npm:^10.2.2"
+    minimatch: "npm:^11.0.8"
     minipass: "npm:^7.1.3"
-    path-scurry: "npm:^2.0.2"
-  checksum: 10c0/e32f4b9029a28f2b2d3610a55758fef37aa9c7098a5ba118628a5332eddd5299c7261d09ed9812e35afac117bc5f1f528ea3a8f4df2d941e38e0bc4f169221f8
-  languageName: node
-  linkType: hard
-
-"glob@npm:^13.0.3":
-  version: 13.0.6
-  resolution: "glob@npm:13.0.6"
-  dependencies:
-    minimatch: "npm:^10.2.2"
-    minipass: "npm:^7.1.3"
-    path-scurry: "npm:^2.0.2"
-  checksum: 10c0/269c236f11a9b50357fe7a8c6aadac667e01deb5242b19c84975628f05f4438d8ee1354bb62c5d6c10f37fd59911b54d7799730633a2786660d8c69f1d18120a
+    path-scurry: "npm:^3.0.0"
+  checksum: 10c0/61f17b5cdf8dc26d3e6a5d98a407bf97fcec862fb6c1fb06c3531b348a309431f6c9c1622ce499dee13ecf454e92a06507139f5e14ddad53caadd3ff7c0ed4ac
   languageName: node
   linkType: hard
 
@@ -12827,22 +12811,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.10":
-  version: 11.0.10
-  resolution: "minimatch@npm:11.0.10"
+"minimatch@npm:11.0.13, minimatch@npm:^11.0.8":
+  version: 11.0.13
+  resolution: "minimatch@npm:11.0.13"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^10.2.2":
-  version: 10.2.6
-  resolution: "minimatch@npm:10.2.6"
-  dependencies:
-    brace-expansion: "npm:^5.0.8"
-  checksum: 10c0/4559a836243b98bd4d17ea9f7edae698717c76399eea7be374f3737f33164e4907f19e9726891ddeb122f750a5a7fa80d2ac43e851d6e5984dc4ff42ec127d3a
+  checksum: 10c0/4f6e8c5f2a0832c24827452e30006566542ee799146badf286fb15981ba2569d215c42cf975514730b93328a13a172c24d1a6362af3ae09244899efc6edfe308
   languageName: node
   linkType: hard
 
@@ -13647,13 +13622,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "path-scurry@npm:2.0.2"
+"path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
   dependencies:
     lru-cache: "npm:^11.0.0"
     minipass: "npm:^7.1.2"
-  checksum: 10c0/b35ad37cf6557a87fd057121ce2be7695380c9138d93e87ae928609da259ea0a170fac6f3ef1eb3ece8a068e8b7f2f3adf5bb2374cf4d4a57fe484954fcc9482
+  checksum: 10c0/e8e932f7cc2406af6111528bead805a986cc01a572af3918f6ab167b467eb544dbd6f7fbdcf47460e6f4e80b4add5fa399ab341c65ca068f030f97ca63bc0ed0
   languageName: node
   linkType: hard
 
@@ -13950,12 +13925,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.9.9":
-  version: 3.9.9
-  resolution: "prettier@npm:3.9.9"
+"prettier@npm:3.9.10":
+  version: 3.9.10
+  resolution: "prettier@npm:3.9.10"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/d50ea2537b2ff7dbd5088a214f4d936484e55c665cea2185b477a55b0770be55f3b156a71f63a9a639def6b334667bb327139dc85f2a1041c0a34752cdc74647
+  checksum: 10c0/0b3531593aa6fb36ac6baf629cb058bda472c59a6938774f931fe55283a07c62e6f56e621b043a82d8a3e21fc284c08c34f9e539fc70072635f79b7bae1a1067
   languageName: node
   linkType: hard
 
@@ -16269,10 +16244,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:8.12.4":
-  version: 8.12.4
-  resolution: "undici@npm:8.12.4"
-  checksum: 10c0/2a83590ce3347ca4e8fb83917bd7ad1d0bcb72ecb6d1a5066f01a89b4941becac569412aa27d7318119ea1a20d217018cce535f8eeed3c1b307d87426f96cfe3
+"undici@npm:8.13.0":
+  version: 8.13.0
+  resolution: "undici@npm:8.13.0"
+  checksum: 10c0/a932546a05c996d1fc11c880ed5253ee06ec858e6a003231c70d6f8e60ba049fa6b0d86483f8e54c2e0bed6c6c51c5bca8780390fe4b4ec5b4504af60078ebde
   languageName: node
   linkType: hard
 
@@ -16613,9 +16588,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:6.4.5":
-  version: 6.4.5
-  resolution: "vite@npm:6.4.5"
+"vite@npm:6.4.6":
+  version: 6.4.6
+  resolution: "vite@npm:6.4.6"
   dependencies:
     esbuild: "npm:^0.25.0"
     fdir: "npm:^6.4.4"
@@ -16664,7 +16639,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/e9bb246caa72197d2cac0ad05cf2c7c2f71d0affa45ce981e555176b26028db5769b98fc919ca7ff368499ae95c534710e56c4e4adfd8d57ea4b41c396ccd7b0
+  checksum: 10c0/7b548e73b4bea00a0d16e7669f0062e2c8832e410ed70f08bc54b8217becbe837ddd85f9bbf0f49225109f7c0bf32e113407e9c6a63dfb5e1289daf963cf7f28
   languageName: node
   linkType: hard
 
@@ -16937,6 +16912,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ws@npm:8.23.0":
+  version: 8.23.0
+  resolution: "ws@npm:8.23.0"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 10c0/1de9b70701c03cdb1b22abd17a1488dc6d22b4dc36a8c32b173d955356ea3634e78aea8ec734a78201dbb34f5a402d9603df32ef267bd477228cd54ae158e2f8
+  languageName: node
+  linkType: hard
+
 "ws@npm:8.23.1":
   version: 8.23.1
   resolution: "ws@npm:8.23.1"
@@ -17066,7 +17056,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zod@npm:^3.19.1, zod@npm:^3.23.8, zod@npm:^3.24.1":
+"zod@npm:^3.19.1, zod@npm:^3.24.1":
   version: 3.25.76
   resolution: "zod@npm:3.25.76"
   checksum: 10c0/5718ec35e3c40b600316c5b4c5e4976f7fee68151bc8f8d90ec18a469be9571f072e1bbaace10f1e85cf8892ea12d90821b200e980ab46916a6166a4260a983c

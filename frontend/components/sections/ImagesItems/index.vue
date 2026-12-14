@@ -10,7 +10,7 @@
       <ScrollBlock>
         <ul v-if="images?.length" ref="list" class="images-items__list">
           <li
-            v-for="item in images"
+            v-for="(item, ind) in images"
             :key="item.id"
             class="images-items__item"
           >
@@ -23,7 +23,7 @@
                 :src="mediaUrl(item.url)"
                 :width="item.width"
                 :height="item.height"
-                alt=" "
+                :alt="imageAlt(item, { project, section, category, n: ind + 1 })"
               >
             </ScrollBlock>
           </li>
@@ -39,6 +39,7 @@ import { ScrollBlock } from '~/components/common'
 
 const { t } = useI18n()
 const { mediaUrl, mediaSrcset } = useMedia()
+const imageAlt = useProjectImageAlt()
 
 const props = defineProps({
   images: Array,
@@ -50,6 +51,10 @@ const props = defineProps({
     type: Boolean,
     default: false,
   },
+  // Название проекта, раздел (страница проекта или блок) и категория — для alt картинок без описания
+  project: String,
+  section: String,
+  category: String,
 })
 
 const classes = computed(() => ['images-items', `images-items_size-${props.imagesSize}`])

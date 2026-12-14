@@ -25,6 +25,15 @@ export function getPostTitle(post) {
   return title
 }
 
+/**
+ * Заголовок поста для страницы, списка и JSON-LD. У поста из одной картинки текста нет —
+ * тогда «Пост в LinkedIn №…»: у каждой такой страницы свой непустой h1 и title.
+ * t — из useI18n() страницы.
+ */
+export function getPostHeading (post, t) {
+  return getPostTitle(post) || t('posts.untitled_{id}', { id: post?.id })
+}
+
 export function getPostImage (post) {
   return post?.image || null
 }

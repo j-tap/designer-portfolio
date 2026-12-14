@@ -47,7 +47,7 @@
 </template>
 
 <script setup>
-import { getPostTitle, getPostImage, getPostPreview, formatPostDate } from '~/utils/post'
+import { getPostHeading, getPostTitle, getPostImage, getPostPreview, formatPostDate } from '~/utils/post'
 
 const { t, d } = useI18n()
 const localePath = useLocalePath()
@@ -72,7 +72,7 @@ const processedPosts = computed(() => props.items.map((post) => {
     ...post,
     image: getPostImage(post),
     imageAlt: title || t('posts.image_alt'),
-    title,
+    title: getPostHeading(post, t),
     preview: getPostPreview(post),
     url: localePath(`/posts/${post.id}`),
     formattedDate: formatPostDate(post, { t, d }),

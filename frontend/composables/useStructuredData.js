@@ -111,7 +111,8 @@ export function useStructuredData(type = 'website', additionalData = {}) {
         '@type': 'Person',
         name: authorName.value,
       },
-      inLanguage: locale.value,
+      // Язык показанной версии: без перевода это оригинал, а не язык страницы
+      inLanguage: project.locale || locale.value,
     }
   })
 

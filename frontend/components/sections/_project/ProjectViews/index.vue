@@ -7,6 +7,8 @@
     >
       <ProjectViewsItem
         :data="item"
+        :project="project"
+        :category="category"
         :display-hint="ind === 0"
         :images-size="imagesSize"
       />
@@ -20,6 +22,9 @@ import { ProjectViewsItem } from '~/components/sections'
 const props = defineProps({
   list: Array,
   imagesSize: String,
+  // Название и категория проекта — для alt картинок (ImagesItems)
+  project: String,
+  category: String,
 })
 </script>
 

@@ -16,3 +16,17 @@ export function kebabToPascalCase (str = '') {
 export function stringToKey (str = '') {
   return str.toString().trim().toLowerCase().replace(/\s+/g, '_')
 }
+
+/**
+ * Текст не длиннее max символов: обрезается по границе слова, в конце — многоточие.
+ * Если пробел далеко от границы (одно длинное слово), режется по символам.
+ */
+export function truncateText (text = '', max = 160) {
+  const value = String(text ?? '').replace(/\s+/g, ' ').trim()
+  if (value.length <= max) return value
+
+  const cut = value.slice(0, max - 1)
+  const space = cut.lastIndexOf(' ')
+  const head = space > max / 2 ? cut.slice(0, space) : cut
+  return `${head.replace(/[\s,.;:!?/|—–-]+$/, '')}…`
+}

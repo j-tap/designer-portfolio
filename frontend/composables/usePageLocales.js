@@ -15,17 +15,22 @@ const usePageLocalesState = () => useState('page-locales', () => null)
 
 /**
  * entry — запись Strapi из useStrapiData (в ней locale и localizations: [{ locale }]).
+ * locales — языки, на которых запись открывается именно по этому адресу, если они известны
+ * (у проекта перевод может быть не связан с разделом из адреса — useProjectLocales).
+ * Без них — все переводы записи.
  */
-export function definePageLocales (entry) {
+export function definePageLocales (entry, locales = null) {
   const state = usePageLocalesState()
   const path = useRoute().path
 
   watchEffect(() => {
     const value = toValue(entry)
+    const own = toValue(locales)
+    const all = value && [value.locale, ...(value.localizations ?? []).map(item => item.locale)]
     state.value = value && {
       path,
       contentLocale: value.locale,
-      locales: [value.locale, ...(value.localizations ?? []).map(item => item.locale)],
+      locales: own?.length ? all.filter(code => code === value.locale || own.includes(code)) : all,
     }
   })
 }

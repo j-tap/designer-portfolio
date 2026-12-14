@@ -50,6 +50,8 @@ const categoryToComponent = {
 const contentLang = useContentLang()
 
 const projectComponent = computed(() => categoryToComponent[props.categorySlug])
+// Раздел в alt картинок, у которых нет своего описания и страницы проекта (useProjectImageAlt)
+const categoryTitle = computed(() => props.project.categories?.find(item => item.slug === props.categorySlug)?.title)
 const listPath = computed(() => portfolioPath(props.categorySlug, props.subcategorySlug))
 const presentationImages = computed(() => (Array.isArray(props.project.presentation) ? props.project.presentation : []))
 const links = computed(() => (props.project.links || [])
@@ -123,11 +125,14 @@ const links = computed(() => (props.project.links || [])
       <ProjectPresentation
         v-if="presentationImages.length"
         :images="presentationImages"
+        :project="project.title"
+        :category="categoryTitle"
       />
       <Component
         :is="projectComponent"
         v-else-if="projectComponent"
         :data="project"
+        :category="categoryTitle"
       />
     </div>
 

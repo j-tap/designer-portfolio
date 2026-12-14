@@ -10,7 +10,7 @@
       :src="imageTop.url"
       :width="imageTop.width"
       :height="imageTop.height"
-      alt=" "
+      :alt="imageTop.alt"
     >
     <ProjectFonts
       :items="props.data.fonts"
@@ -35,7 +35,7 @@
           :width="item.width"
           :height="item.height"
           itemprop
-          alt=" "
+          :alt="item.alt"
         />
       </li>
     </ul>
@@ -49,7 +49,7 @@
       :src="imageBottom.url"
       :width="imageBottom.width"
       :height="imageBottom.height"
-      alt=" "
+      :alt="imageBottom.alt"
     >
   </div>
 </template>
@@ -59,17 +59,26 @@ import { ImgBlock } from '~/components/common'
 import { ProjectColors, ProjectFonts } from '~/components/sections'
 
 const { mediaImage } = useMedia()
+const imageAlt = useProjectImageAlt()
 
 const props = defineProps({
   data: Object,
+  // Категория проекта — раздел в alt картинок без описания и без страницы проекта
+  category: String,
+})
+
+const withAlt = section => (file, index) => ({
+  ...mediaImage(file),
+  alt: imageAlt(file, { project: props.data.title, section, category: props.category, n: index + 1 }),
 })
 
 // Первая картинка проекта — над шрифтами и цветами, последняя (если их больше одной) — в самом низу
-const images = computed(() => (props.data.images || []).map(mediaImage))
+const images = computed(() => (props.data.images || []).map(withAlt(null)))
 const imageTop = computed(() => images.value[0] || null)
 const imageBottom = computed(() => (images.value.length > 1 ? images.value.at(-1) : null))
 
-const imagesList = computed(() => (props.data.pages || []).flatMap(page => (page.images || []).map(mediaImage)))
+const imagesList = computed(() => (props.data.pages || [])
+  .flatMap(page => (page.images || []).map(withAlt(page.title))))
 </script>
 
 <style lang="scss" src="./style.scss" scoped/>

@@ -36,8 +36,25 @@ services:
       - "traefik.http.routers.konoiko-http.entrypoints=web"
       - "traefik.http.routers.konoiko-http.middlewares=konoiko-https-redirect"
 
+      # www — на основной домен одним постоянным редиректом, и с http, и с https.
+      # Роутер на websecure с certresolver нужен, чтобы Let's Encrypt выдал сертификат и для www:
+      # без него https://www отдавал бы сертификат Traefik по умолчанию и 404
+      - "traefik.http.routers.konoiko-www.rule=Host(`www.${TRAEFIK_DOMAIN}`)"
+      - "traefik.http.routers.konoiko-www.entrypoints=websecure"
+      - "traefik.http.routers.konoiko-www.tls.certresolver=myresolver"
+      - "traefik.http.routers.konoiko-www.middlewares=konoiko-www-redirect"
+      - "traefik.http.routers.konoiko-www-http.rule=Host(`www.${TRAEFIK_DOMAIN}`)"
+      - "traefik.http.routers.konoiko-www-http.entrypoints=web"
+      - "traefik.http.routers.konoiko-www-http.middlewares=konoiko-www-redirect"
+
       # Middleware definition
+      # permanent — 301 (308 для не-GET): поисковики переносят адрес на https, а не держат оба
       - "traefik.http.middlewares.konoiko-https-redirect.redirectscheme.scheme=https"
+      - "traefik.http.middlewares.konoiko-https-redirect.redirectscheme.permanent=true"
+      # Путь и параметры сохраняются. $$ — знак $ для docker compose (envsubst его не трогает)
+      - "traefik.http.middlewares.konoiko-www-redirect.redirectregex.regex=^https?://[^/]+(.*)"
+      - "traefik.http.middlewares.konoiko-www-redirect.redirectregex.replacement=https://${TRAEFIK_DOMAIN}$${1}"
+      - "traefik.http.middlewares.konoiko-www-redirect.redirectregex.permanent=true"
 
       # Security headers for every HTTPS response (site and Strapi).
       # HSTS without includeSubDomains, so other subdomains are not forced onto HTTPS.

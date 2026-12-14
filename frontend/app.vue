@@ -8,7 +8,7 @@
 </template>
 
 <script setup>
-import { defaultLocale } from '~/config/i18n'
+import { contentLocales, defaultLocale } from '~/config/i18n'
 import CookieBanner from '~/components/common/CookieBanner/index.vue'
 
 const { isLoading } = useLoadingIndicator()
@@ -30,12 +30,15 @@ const absoluteUrl = useAbsoluteUrl()
 // - Страница без перевода показывает оригинал (useStrapiData) — это копия страницы на языке
 //   оригинала: canonical и og:url ведут на неё, чтобы поисковики не считали копию переводом.
 // - У версий посадочной страницы свои адреса (slug на каждом языке): hreflang ведёт на них
+// - x-default есть всегда: версия на языке по умолчанию, а если её нет — первая существующая
+//   по цепочке языков (contentLocales), как и оригинал, который показывается без перевода
 useHead(computed(() => {
   const exists = code => pageLocales.value.includes(code)
   const original = contentLocale.value !== locale.value
     && absoluteUrl(pagePaths.value[contentLocale.value] ?? switchLocalePath(contentLocale.value))
   const { link = [], meta = [], ...head } = localeHead.value
-  const hreflangLocale = hreflang => (hreflang === 'x-default' ? defaultLocale : hreflang.split('-')[0])
+  const xDefault = contentLocales(defaultLocale).find(exists) ?? defaultLocale
+  const hreflangLocale = hreflang => (hreflang === 'x-default' ? xDefault : hreflang.split('-')[0])
 
   return {
     ...head,
@@ -43,8 +46,14 @@ useHead(computed(() => {
       .filter(({ hreflang }) => !hreflang || exists(hreflangLocale(hreflang)))
       .map((item) => {
         if (original && item.rel === 'canonical') return { ...item, href: original }
-        const own = item.hreflang && pagePaths.value[hreflangLocale(item.hreflang)]
-        return own ? { ...item, href: absoluteUrl(own) } : item
+        if (!item.hreflang) return item
+        const code = hreflangLocale(item.hreflang)
+        const own = pagePaths.value[code]
+        if (own) return { ...item, href: absoluteUrl(own) }
+        // x-default — тот же адрес, что у версии на выбранном языке
+        return item.hreflang === 'x-default' && code !== defaultLocale
+          ? { ...item, href: absoluteUrl(switchLocalePath(code)) }
+          : item
       }),
     meta: meta
       .filter(({ property, content }) => property !== 'og:locale:alternate'

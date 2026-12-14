@@ -34,15 +34,17 @@ const { t } = useI18n()
 const route = useRoute()
 const { category: categorySlug, slug } = route.params
 
-const { data: project } = await useProject({
+const projectFilters = {
   slug: { $eq: slug },
   categories: { slug: { $eq: categorySlug } },
-}, { required: false })
+}
+const { data: project } = await useProject(projectFilters, { required: false })
 
 let moreProjects, subcategory, subcategories, projects
 
 if (project.value) {
-  ({ moreProjects } = useProjectPage(project, { categorySlug }))
+  const { data: locales } = await useProjectLocales(projectFilters)
+  ;({ moreProjects } = useProjectPage(project, { categorySlug, locales }))
 }
 else {
   ({ data: subcategory } = await useRequiredStrapiData('subcategory-projects', {

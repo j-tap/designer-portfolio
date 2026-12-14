@@ -7,6 +7,9 @@
     <dd class="view-item__body">
       <ImagesItems
         :images="props.data.images"
+        :project="props.project"
+        :section="props.data.title"
+        :category="props.category"
         :images-size="props.imagesSize"
         :display-hint="props.displayHint"
         class="view-item__images-items"
@@ -22,6 +25,9 @@ const props = defineProps({
   data: Object,
   displayHint: Boolean,
   imagesSize: String,
+  // Название и категория проекта — для alt картинок (ImagesItems)
+  project: String,
+  category: String,
 })
 </script>
 

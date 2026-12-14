@@ -19,11 +19,15 @@ import { PortfolioProject } from '~/components/sections'
 const route = useRoute()
 const { category: categorySlug, slug: subcategorySlug, project: projectSlug } = route.params
 
-const { data: project } = await useProject({
+const filters = {
   slug: { $eq: projectSlug },
   categories: { slug: { $eq: categorySlug } },
   subcategories: { slug: { $eq: subcategorySlug } },
-})
+}
+const [{ data: project }, { data: locales }] = await Promise.all([
+  useProject(filters),
+  useProjectLocales(filters),
+])
 
-const { moreProjects } = useProjectPage(project, { categorySlug, subcategorySlug })
+const { moreProjects } = useProjectPage(project, { categorySlug, subcategorySlug, locales })
 </script>

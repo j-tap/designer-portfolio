@@ -18,7 +18,7 @@
         <h3 v-if="page.subtitle" class="uiux-page__subtitle">{{ page.subtitle }}</h3>
         <ul v-if="page.images.length" class="uiux-page__images">
           <li
-            v-for="img in page.images"
+            v-for="(img, imgInd) in page.images"
             :key="img.id"
             class="uiux-page__images-item"
           >
@@ -30,7 +30,7 @@
               :blurhash="img.blurhash"
               :width="img.width"
               :height="img.height"
-              :alt="page.subtitle"
+              :alt="imageAlt(img, { project: props.data.title, section: page.title, category: props.category, n: imgInd + 1 })"
               itemprop
             />
           </li>
@@ -49,6 +49,7 @@
     <ProjectViewsItem
       v-if="displayOthers"
       :data="viewOther"
+      :project="props.data.title"
       :display-hint="displayOthers"
       images-size="large"
       class="project-uiux__other-pages"
@@ -56,6 +57,7 @@
     <ProjectViewsItem
       v-if="displayAdaptive"
       :data="viewAdaptive"
+      :project="props.data.title"
       :display-hint="!displayOthers"
       images-size="small"
       class="project-uiux__mobile-pages"
@@ -69,10 +71,13 @@ import { ProjectViewsItem, ProjectColors, ProjectFonts } from '~/components/sect
 import { pageTypes, getPagesByType } from '~/utils/projectPages'
 
 const { mediaUrl, mediaSrcset } = useMedia()
+const imageAlt = useProjectImageAlt()
 
 const { t } = useI18n()
 const props = defineProps({
   data: Object,
+  // Категория проекта — раздел в alt картинок страницы без названия
+  category: String,
 })
 
 const pagesEl = ref(null)

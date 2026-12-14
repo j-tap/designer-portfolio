@@ -12,7 +12,7 @@
         <div class="post-full__body">
           <div class="post-full__left">
             <header class="post-full__head">
-              <h1 class="post-full__title" itemprop="headline">{{ getPostTitle(post) }}</h1>
+              <h1 class="post-full__title" itemprop="headline">{{ pageTitle }}</h1>
               <time 
                 class="post-full__date" 
                 :datetime="post.created_at"
@@ -66,7 +66,7 @@
 <script setup>
 import { BackLink } from '~/components/common'
 import { ContentWrap } from '~/components/structure'
-import { getPostTitle, getPostImage, formatPostDate } from '~/utils/post'
+import { getPostHeading, getPostTitle, getPostImage, formatPostDate } from '~/utils/post'
 import { safeUrl } from '~/utils/url'
 
 const absoluteUrl = useAbsoluteUrl()
@@ -89,7 +89,7 @@ if (error.value) {
 }
 
 const post = computed(() => postData.value?.data || null)
-const pageTitle = computed(() => (post.value ? getPostTitle(post.value) : t('menu.posts')))
+const pageTitle = computed(() => (post.value ? getPostHeading(post.value, t) : t('menu.posts')))
 const pageDescription = computed(() => post.value?.text?.replace(/\n/g, ' ').trim() || t('posts.description'))
 
 usePageMeta({

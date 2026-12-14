@@ -1,7 +1,7 @@
 <template>
   <div class="page-donate">
     <ContentWrap>
-      <TitleOutline class="page-donate__title">{{ title }}</TitleOutline>
+      <TitleOutline class="page-donate__title" tag="h1">{{ title }}</TitleOutline>
       <p v-if="description" class="page-donate__description">{{ description }}</p>
       <DonateList :items="options" class="page-donate__list" />
     </ContentWrap>

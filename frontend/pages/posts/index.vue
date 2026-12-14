@@ -49,7 +49,7 @@
 import { TitleOutline } from '~/components/common'
 import { ContentWrap } from '~/components/structure'
 import { PostsList } from '~/components/sections'
-import { getPostTitle, getPostImage } from '~/utils/post'
+import { getPostHeading, getPostImage } from '~/utils/post'
 
 const absoluteUrl = useAbsoluteUrl()
 
@@ -92,7 +92,7 @@ useJsonLd(() => posts.value.length && {
   url: absoluteUrl(currentPage.value > 1 ? `${route.path}?page=${currentPage.value}` : route.path),
   blogPost: posts.value.slice(0, 10).map(post => ({
     '@type': 'BlogPosting',
-    headline: getPostTitle(post),
+    headline: getPostHeading(post, t),
     datePublished: post.created_at,
     author: {
       '@type': 'Person',

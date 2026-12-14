@@ -234,7 +234,7 @@ useJsonLd(() => {
       serviceType: landing.value.title,
       description: landing.value.seo?.description || landing.value.hero?.lead,
       url,
-      inLanguage: landing.value.locale,
+      // inLanguage у Service в schema.org нет (только у CreativeWork, Event…): валидатор считает его ошибкой
       provider: authorName.value
         ? {
             '@type': 'Person',

@@ -1,6 +1,6 @@
 <template>
   <div class="page-reviews info-section">
-    <TitleOutline class="page-reviews__title">{{ title }}</TitleOutline>
+    <TitleOutline class="page-reviews__title" tag="h1">{{ title }}</TitleOutline>
 
     <div class="page-reviews__wrap">
       <ReviewsList

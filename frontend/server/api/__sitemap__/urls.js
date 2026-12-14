@@ -2,7 +2,7 @@ import qs from 'qs'
 import { asSitemapUrl, defineSitemapEventHandler } from '#imports'
 import { fetchAllPosts } from '~/server/utils/postsCache'
 import i18nConfig from '~/config/i18n'
-import { listOnly, portfolioPath, projectPaths } from '~/config/portfolio'
+import { portfolioPath, projectPaths } from '~/config/portfolio'
 
 const locales = i18nConfig.locales.map(locale => locale.code)
 
@@ -63,10 +63,10 @@ export default defineSitemapEventHandler(async () => {
       locale,
     }, locale)
 
+    // Страница категории — в карте всегда, и у категорий без страниц работ (listOnly): это
+    // индексируемый список со ссылкой из портфолио. Страниц самих работ у таких категорий нет (projectPaths)
     categories.forEach((category) => {
-      if (!listOnly.categories.includes(category.slug)) {
-        add(locale, portfolioPath(category.slug), { priority: 0.8, changefreq: 'weekly', lastmod: category.updatedAt })
-      }
+      add(locale, portfolioPath(category.slug), { priority: 0.8, changefreq: 'weekly', lastmod: category.updatedAt })
       category.subcategories?.forEach((subcategory) => {
         add(locale, portfolioPath(category.slug, subcategory.slug), {
           priority: 0.7,

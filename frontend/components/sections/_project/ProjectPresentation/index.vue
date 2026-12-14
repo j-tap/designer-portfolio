@@ -2,9 +2,13 @@
 import { ImgBlock } from '~/components/common'
 
 const { mediaUrl, mediaSrcset } = useMedia()
+const imageAlt = useProjectImageAlt()
 
 const props = defineProps({
   images: Array,
+  // Название проекта и категория — для alt картинок без описания
+  project: String,
+  category: String,
 })
 
 const sortedImages = computed(() => {
@@ -24,7 +28,7 @@ const sortedImages = computed(() => {
       :blurhash="img.blurhash"
       :width="img.width"
       :height="img.height"
-      :alt="img.slug || img.name"
+      :alt="imageAlt(img, { project, category, n: index + 1 })"
       class="project-presentation__img"
       itemprop
     />

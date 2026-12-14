@@ -1,4 +1,9 @@
+import { truncateText } from '~/utils/formatData'
+
 const DESCRIPTION_MAX = 160
+// Длиннее поисковики обрезают заголовок в выдаче (Ahrefs отмечает такие страницы)
+const TITLE_MAX = 60
+const TITLE_SEPARATOR = ' | '
 const ROBOTS_INDEX = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
 
 /**
@@ -30,15 +35,23 @@ export function usePageMeta (info = {}) {
   const siteName = useSiteName()
 
   // На главной — только заголовок сайта, на остальных — «Страница | Сайт».
-  // exactTitle — заголовок уже полный (SEO-заголовок из Strapi), выводится как есть
+  // exactTitle — заголовок уже полный (SEO-заголовок из Strapi), выводится как есть.
+  // Не помещается в TITLE_MAX — после страницы короткое имя (app.short_name), а сама страница
+  // обрезается по слову: заголовок проекта или поста бывает длинным
   const title = computed(() => {
     const own = toValue(info.title) || siteMeta.value.title || t('app.name')
-    return getRouteBaseName(route) === 'index' || toValue(info.exactTitle) ? own : `${own} | ${siteName.value}`
+    if (getRouteBaseName(route) === 'index' || toValue(info.exactTitle)) return own
+
+    const full = `${own}${TITLE_SEPARATOR}${siteName.value}`
+    if (full.length <= TITLE_MAX) return full
+
+    const brand = t('app.short_name') || siteName.value
+    return `${truncateText(own, TITLE_MAX - TITLE_SEPARATOR.length - brand.length)}${TITLE_SEPARATOR}${brand}`
   })
 
   const description = computed(() => {
     const text = toValue(info.description) || siteMeta.value.description
-    return text?.length > DESCRIPTION_MAX ? `${text.slice(0, DESCRIPTION_MAX - 3)}...` : text
+    return text && truncateText(text, DESCRIPTION_MAX)
   })
 
   // Картинка страницы и картинка сайта лежат в медиатеке Strapi, запасная — в public сайта
